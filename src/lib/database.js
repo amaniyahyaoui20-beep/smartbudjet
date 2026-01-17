@@ -445,7 +445,7 @@ export const expensesDB = {
     expenses.forEach((expense) => {
       if (!stats[expense.category]) {
         stats[expense.category] = {
-          name: expense.category,
+          category: expense.category,
           total: 0,
           count: 0,
           expenses: [],
