@@ -1,0 +1,399 @@
+{
+  "version": 1,
+  "exportedAt": "2026-01-17T00:00:00.000Z",
+  "data": {
+    "settings": [
+      { "key": "monthlyIncome", "value": 2500 },
+      { "key": "theme", "value": "system" }
+    ],
+    "categories": [
+      {
+        "id": 1,
+        "name": "Alimentation",
+        "createdAt": "2025-09-01T00:00:00.000Z"
+      },
+      { "id": 2, "name": "Transport", "createdAt": "2025-09-01T00:00:00.000Z" },
+      { "id": 3, "name": "Loyer", "createdAt": "2025-09-01T00:00:00.000Z" },
+      {
+        "id": 4,
+        "name": "Divertissement",
+        "createdAt": "2025-09-01T00:00:00.000Z"
+      },
+      { "id": 5, "name": "Santé", "createdAt": "2025-09-01T00:00:00.000Z" },
+      { "id": 6, "name": "Shopping", "createdAt": "2025-09-01T00:00:00.000Z" },
+      { "id": 7, "name": "Factures", "createdAt": "2025-09-01T00:00:00.000Z" },
+      { "id": 8, "name": "Autre", "createdAt": "2025-09-01T00:00:00.000Z" }
+    ],
+    "expenses": [
+      {
+        "id": 1,
+        "category": "Loyer",
+        "amount": 850,
+        "date": "2026-01-01T00:00:00.000Z",
+        "description": "Loyer mensuel janvier",
+        "createdAt": "2026-01-01T00:00:00.000Z"
+      },
+      {
+        "id": 2,
+        "category": "Alimentation",
+        "amount": 45.5,
+        "date": "2026-01-02T00:00:00.000Z",
+        "description": "Courses Carrefour",
+        "createdAt": "2026-01-02T00:00:00.000Z"
+      },
+      {
+        "id": 3,
+        "category": "Transport",
+        "amount": 75,
+        "date": "2026-01-02T00:00:00.000Z",
+        "description": "Pass Navigo mensuel",
+        "createdAt": "2026-01-02T00:00:00.000Z"
+      },
+      {
+        "id": 4,
+        "category": "Factures",
+        "amount": 65.9,
+        "date": "2026-01-03T00:00:00.000Z",
+        "description": "Électricité EDF",
+        "createdAt": "2026-01-03T00:00:00.000Z"
+      },
+      {
+        "id": 5,
+        "category": "Factures",
+        "amount": 29.99,
+        "date": "2026-01-03T00:00:00.000Z",
+        "description": "Internet Orange",
+        "createdAt": "2026-01-03T00:00:00.000Z"
+      },
+      {
+        "id": 6,
+        "category": "Alimentation",
+        "amount": 12.8,
+        "date": "2026-01-04T00:00:00.000Z",
+        "description": "Boulangerie",
+        "createdAt": "2026-01-04T00:00:00.000Z"
+      },
+      {
+        "id": 7,
+        "category": "Divertissement",
+        "amount": 13.99,
+        "date": "2026-01-05T00:00:00.000Z",
+        "description": "Netflix",
+        "createdAt": "2026-01-05T00:00:00.000Z"
+      },
+      {
+        "id": 8,
+        "category": "Alimentation",
+        "amount": 67.3,
+        "date": "2026-01-06T00:00:00.000Z",
+        "description": "Courses Leclerc",
+        "createdAt": "2026-01-06T00:00:00.000Z"
+      },
+      {
+        "id": 9,
+        "category": "Santé",
+        "amount": 25,
+        "date": "2026-01-07T00:00:00.000Z",
+        "description": "Pharmacie - médicaments",
+        "createdAt": "2026-01-07T00:00:00.000Z"
+      },
+      {
+        "id": 10,
+        "category": "Shopping",
+        "amount": 49.99,
+        "date": "2026-01-08T00:00:00.000Z",
+        "description": "Vêtements H&M",
+        "createdAt": "2026-01-08T00:00:00.000Z"
+      },
+      {
+        "id": 11,
+        "category": "Divertissement",
+        "amount": 35,
+        "date": "2026-01-09T00:00:00.000Z",
+        "description": "Restaurant avec amis",
+        "createdAt": "2026-01-09T00:00:00.000Z"
+      },
+      {
+        "id": 12,
+        "category": "Transport",
+        "amount": 45,
+        "date": "2026-01-10T00:00:00.000Z",
+        "description": "Essence",
+        "createdAt": "2026-01-10T00:00:00.000Z"
+      },
+      {
+        "id": 13,
+        "category": "Alimentation",
+        "amount": 23.4,
+        "date": "2026-01-11T00:00:00.000Z",
+        "description": "Marché fruits & légumes",
+        "createdAt": "2026-01-11T00:00:00.000Z"
+      },
+      {
+        "id": 14,
+        "category": "Factures",
+        "amount": 19.99,
+        "date": "2026-01-12T00:00:00.000Z",
+        "description": "Spotify Premium",
+        "createdAt": "2026-01-12T00:00:00.000Z"
+      },
+      {
+        "id": 15,
+        "category": "Alimentation",
+        "amount": 55.6,
+        "date": "2026-01-13T00:00:00.000Z",
+        "description": "Courses Monoprix",
+        "createdAt": "2026-01-13T00:00:00.000Z"
+      },
+      {
+        "id": 16,
+        "category": "Divertissement",
+        "amount": 22.5,
+        "date": "2026-01-14T00:00:00.000Z",
+        "description": "Cinéma UGC",
+        "createdAt": "2026-01-14T00:00:00.000Z"
+      },
+      {
+        "id": 17,
+        "category": "Shopping",
+        "amount": 89.99,
+        "date": "2026-01-15T00:00:00.000Z",
+        "description": "Amazon - accessoires",
+        "createdAt": "2026-01-15T00:00:00.000Z"
+      },
+      {
+        "id": 18,
+        "category": "Alimentation",
+        "amount": 18.9,
+        "date": "2026-01-16T00:00:00.000Z",
+        "description": "Café et déjeuner",
+        "createdAt": "2026-01-16T00:00:00.000Z"
+      },
+      {
+        "id": 19,
+        "category": "Loyer",
+        "amount": 850,
+        "date": "2025-12-01T00:00:00.000Z",
+        "description": "Loyer mensuel décembre",
+        "createdAt": "2025-12-01T00:00:00.000Z"
+      },
+      {
+        "id": 20,
+        "category": "Alimentation",
+        "amount": 125.6,
+        "date": "2025-12-05T00:00:00.000Z",
+        "description": "Courses de Noël",
+        "createdAt": "2025-12-05T00:00:00.000Z"
+      },
+      {
+        "id": 21,
+        "category": "Shopping",
+        "amount": 150,
+        "date": "2025-12-10T00:00:00.000Z",
+        "description": "Cadeaux de Noël",
+        "createdAt": "2025-12-10T00:00:00.000Z"
+      },
+      {
+        "id": 22,
+        "category": "Transport",
+        "amount": 75,
+        "date": "2025-12-01T00:00:00.000Z",
+        "description": "Pass Navigo mensuel",
+        "createdAt": "2025-12-01T00:00:00.000Z"
+      },
+      {
+        "id": 23,
+        "category": "Divertissement",
+        "amount": 85,
+        "date": "2025-12-24T00:00:00.000Z",
+        "description": "Réveillon restaurant",
+        "createdAt": "2025-12-24T00:00:00.000Z"
+      },
+      {
+        "id": 24,
+        "category": "Factures",
+        "amount": 85.5,
+        "date": "2025-12-15T00:00:00.000Z",
+        "description": "Électricité décembre",
+        "createdAt": "2025-12-15T00:00:00.000Z"
+      },
+      {
+        "id": 25,
+        "category": "Alimentation",
+        "amount": 78.3,
+        "date": "2025-12-20T00:00:00.000Z",
+        "description": "Courses semaine",
+        "createdAt": "2025-12-20T00:00:00.000Z"
+      },
+      {
+        "id": 26,
+        "category": "Divertissement",
+        "amount": 45,
+        "date": "2025-12-31T00:00:00.000Z",
+        "description": "Nouvel an soirée",
+        "createdAt": "2025-12-31T00:00:00.000Z"
+      },
+      {
+        "id": 27,
+        "category": "Santé",
+        "amount": 35,
+        "date": "2025-12-22T00:00:00.000Z",
+        "description": "Consultation médecin",
+        "createdAt": "2025-12-22T00:00:00.000Z"
+      },
+      {
+        "id": 28,
+        "category": "Loyer",
+        "amount": 850,
+        "date": "2025-11-01T00:00:00.000Z",
+        "description": "Loyer mensuel novembre",
+        "createdAt": "2025-11-01T00:00:00.000Z"
+      },
+      {
+        "id": 29,
+        "category": "Transport",
+        "amount": 75,
+        "date": "2025-11-01T00:00:00.000Z",
+        "description": "Pass Navigo mensuel",
+        "createdAt": "2025-11-01T00:00:00.000Z"
+      },
+      {
+        "id": 30,
+        "category": "Alimentation",
+        "amount": 210.4,
+        "date": "2025-11-10T00:00:00.000Z",
+        "description": "Courses du mois",
+        "createdAt": "2025-11-10T00:00:00.000Z"
+      },
+      {
+        "id": 31,
+        "category": "Factures",
+        "amount": 55.2,
+        "date": "2025-11-15T00:00:00.000Z",
+        "description": "Électricité novembre",
+        "createdAt": "2025-11-15T00:00:00.000Z"
+      },
+      {
+        "id": 32,
+        "category": "Shopping",
+        "amount": 120,
+        "date": "2025-11-25T00:00:00.000Z",
+        "description": "Black Friday achats",
+        "createdAt": "2025-11-25T00:00:00.000Z"
+      },
+      {
+        "id": 33,
+        "category": "Divertissement",
+        "amount": 40,
+        "date": "2025-11-20T00:00:00.000Z",
+        "description": "Bowling soirée",
+        "createdAt": "2025-11-20T00:00:00.000Z"
+      },
+      {
+        "id": 34,
+        "category": "Santé",
+        "amount": 80,
+        "date": "2025-11-18T00:00:00.000Z",
+        "description": "Dentiste contrôle",
+        "createdAt": "2025-11-18T00:00:00.000Z"
+      },
+      {
+        "id": 35,
+        "category": "Loyer",
+        "amount": 850,
+        "date": "2025-10-01T00:00:00.000Z",
+        "description": "Loyer mensuel octobre",
+        "createdAt": "2025-10-01T00:00:00.000Z"
+      },
+      {
+        "id": 36,
+        "category": "Transport",
+        "amount": 75,
+        "date": "2025-10-01T00:00:00.000Z",
+        "description": "Pass Navigo mensuel",
+        "createdAt": "2025-10-01T00:00:00.000Z"
+      },
+      {
+        "id": 37,
+        "category": "Alimentation",
+        "amount": 185.9,
+        "date": "2025-10-08T00:00:00.000Z",
+        "description": "Courses supermarché",
+        "createdAt": "2025-10-08T00:00:00.000Z"
+      },
+      {
+        "id": 38,
+        "category": "Divertissement",
+        "amount": 55,
+        "date": "2025-10-15T00:00:00.000Z",
+        "description": "Concert",
+        "createdAt": "2025-10-15T00:00:00.000Z"
+      },
+      {
+        "id": 39,
+        "category": "Factures",
+        "amount": 45.8,
+        "date": "2025-10-12T00:00:00.000Z",
+        "description": "Électricité octobre",
+        "createdAt": "2025-10-12T00:00:00.000Z"
+      },
+      {
+        "id": 40,
+        "category": "Shopping",
+        "amount": 65,
+        "date": "2025-10-22T00:00:00.000Z",
+        "description": "Décoration maison",
+        "createdAt": "2025-10-22T00:00:00.000Z"
+      },
+      {
+        "id": 41,
+        "category": "Loyer",
+        "amount": 850,
+        "date": "2025-09-01T00:00:00.000Z",
+        "description": "Loyer mensuel septembre",
+        "createdAt": "2025-09-01T00:00:00.000Z"
+      },
+      {
+        "id": 42,
+        "category": "Transport",
+        "amount": 75,
+        "date": "2025-09-01T00:00:00.000Z",
+        "description": "Pass Navigo mensuel",
+        "createdAt": "2025-09-01T00:00:00.000Z"
+      },
+      {
+        "id": 43,
+        "category": "Alimentation",
+        "amount": 195.2,
+        "date": "2025-09-12T00:00:00.000Z",
+        "description": "Courses rentrée",
+        "createdAt": "2025-09-12T00:00:00.000Z"
+      },
+      {
+        "id": 44,
+        "category": "Shopping",
+        "amount": 200,
+        "date": "2025-09-05T00:00:00.000Z",
+        "description": "Fournitures rentrée",
+        "createdAt": "2025-09-05T00:00:00.000Z"
+      },
+      {
+        "id": 45,
+        "category": "Factures",
+        "amount": 42.5,
+        "date": "2025-09-10T00:00:00.000Z",
+        "description": "Électricité septembre",
+        "createdAt": "2025-09-10T00:00:00.000Z"
+      },
+      {
+        "id": 46,
+        "category": "Divertissement",
+        "amount": 28,
+        "date": "2025-09-20T00:00:00.000Z",
+        "description": "Musée expo",
+        "createdAt": "2025-09-20T00:00:00.000Z"
+      }
+    ],
+    "chatMessages": []
+  }
+}
