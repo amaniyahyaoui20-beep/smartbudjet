@@ -3,16 +3,20 @@
  * Provides a conversational financial assistant using Gemini FREE TIER
  */
 
+import { GoogleGenAI } from "@google/genai";
+
 const GEMINI_API_KEY = import.meta.env.VITE_GEMINI_API_KEY || "";
 const GEMINI_MODEL =
-  import.meta.env.VITE_GEMINI_MODEL || "gemini-1.5-flash";
+  import.meta.env.VITE_GEMINI_MODEL || "gemini-3-flash-preview";
 
 if (!GEMINI_API_KEY) {
   console.warn(
     "VITE_GEMINI_API_KEY not set. AI requests will fall back to mock responses."
   );
 }
-console.log("Using Gemini model:", GEMINI_API_KEY);
+console.log("Using Gemini model:", GEMINI_MODEL);
+
+const genAI = new GoogleGenAI({ apiKey: GEMINI_API_KEY });
 /**
  * Build the system context with user's financial data
  */
@@ -148,31 +152,35 @@ export async function sendChatMessage(
       .filter(Boolean)
       .join("\n\n");
 
-    const res = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${GEMINI_API_KEY}`,
-      {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          contents: [
-            {
-              role: "user",
-              parts: [{ text: prompt }],
-            },
-          ],
-          generationConfig: {
-            temperature: 0.6,
-            maxOutputTokens: 512,
-          },
-        }),
+    // Try the configured model, then fall back to a known newer model if needed
+    const fallbackModel = import.meta.env.VITE_GEMINI_FALLBACK_MODEL || "gemini-3-flash-preview";
+    const modelsToTry = Array.from(new Set([GEMINI_MODEL, fallbackModel]));
+    let response = null;
+    let lastErr = null;
+
+    for (const model of modelsToTry) {
+      try {
+        console.log(`Attempting model: ${model}`);
+        response = await genAI.models.generateContent({
+          model,
+          contents: prompt,
+          temperature: 0.6,
+          maxOutputTokens: 512,
+        });
+        break;
+      } catch (e) {
+        lastErr = e;
+        console.warn(`Model ${model} failed:`, e);
       }
-    );
+    }
 
-    if (!res.ok) throw new Error(`Gemini HTTP ${res.status}`);
+    if (!response) throw lastErr || new Error("No Gemini response from any model");
 
-    const data = await res.json();
+    // Try common response shapes: `text` (SDK sample) or nested output content
     const text =
-      data?.candidates?.[0]?.content?.parts
+      response?.text ||
+      response?.output?.[0]?.content?.[0]?.text ||
+      response?.candidates?.[0]?.content?.parts
         ?.map((p) => p.text)
         .join("") || null;
 
